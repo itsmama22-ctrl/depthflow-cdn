@@ -1,6 +1,6 @@
 {
   "category": "cosmos",
-  "updatedAt": "2026-12-09T08:46:48.077Z",
+  "updatedAt": "2026-12-10T02:00:21.456Z",
   "total": 21,
   "items": [
     {
@@ -9,8 +9,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#0c2626",
-      "thumbUrl": "https://images.unsplash.com/photo-1570556319136-3cfc640168a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8MXx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODA2MDEwfDA&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1570556319136-3cfc640168a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8MXx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODA2MDEwfDA&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1570556319136-3cfc640168a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8MXx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODY4MDIzfDA&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1570556319136-3cfc640168a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8MXx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODY4MDIzfDA&ixlib=rb-4.1.0&q=85",
       "photographer": "Gary Scott",
       "photographerURL": "https://unsplash.com/@garyscott_?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "YvRTYzkT6Hs"
@@ -21,8 +21,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g2d726b2b4f9364a38d77da5580308f464131dc1aea5d3d93854938e93d46aec15d819ea8cd3657f0a42e764b9a6c67e0b7328ae77b01327760d1f51d587841e9_640.jpg",
-      "fullUrl": "https://pixabay.com/get/gd80c55d7a9c83e2bc0084e8cf4f4038dae323dbe19aa2cbc8def8a5030995480553cdb8084dad3894ea800aa7f5c71f7b3234f02c851dde06b40665ce17ee504_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g8646cd5b47f70197315bb26b08ecedcd6e79a834fce57b7586b3468685d2bd280b514b68fe6c6d9fb723344254b435c5a2ac665c68b4359f34d5643179914751_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g3de966a4d5dad5e7bebd4169416cab0b80bfe3838dab9867b19632ffa2f0e48a5e2e28f8159ead8d69edba3c9aea594c512603bbec675e42335d76c420473578_1280.jpg",
       "photographer": "51581",
       "photographerURL": "https://pixabay.com/photos/universe-earth-planet-space-cosmos-1784292/"
     },
@@ -32,8 +32,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#262626",
-      "thumbUrl": "https://images.unsplash.com/photo-1530508777238-14544088c3ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8Mnx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODA2MDEwfDA&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1530508777238-14544088c3ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8Mnx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODA2MDEwfDA&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1530508777238-14544088c3ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8Mnx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODY4MDIzfDA&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1530508777238-14544088c3ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXxzZWFyY2h8Mnx8bmVidWxhJTIwZ2FsYXh5JTIwbWlsa3klMjB3YXl8ZW58MXwxfHxibGFja3wxNzk2ODY4MDIzfDA&ixlib=rb-4.1.0&q=85",
       "photographer": "Raphael Nogueira",
       "photographerURL": "https://unsplash.com/@phaelnogueira?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "svbDI1Pq30s"
@@ -44,8 +44,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gf19ef9afcaefef7fb83e7965b11a0c1a92d340872a97ed589a83a3ce0cabf4e87013bea40e583a13fc11439db3c2cbb4da5913a0ce46ee4677c35dd80ca7f0a2_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g604904d466dc073c0aacfa8687b7a7df26c06a8d369be9b170a426337107dd6f3631ce0a6a332b60c6659859efb7d28b2f5d8f97b45b8fd4d3bbc4aded3f105c_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g14a8fbe114e49f5ec3daddf9e87e52e44ed6dfe29b87920fcf0775db5603bc6cc4165dd27a5818e2d2a9beb565d13a381eca9d4ce74a2493eb407722738c3c83_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g9ad01f936d074c34008504f79a758db1709a77df40eb8a4ac6f90100ac83d94d868b1ca62be6e39ba8cd935d1022785461381d498d6ca3052113bedfa66fb887_1280.jpg",
       "photographer": "Terranaut",
       "photographerURL": "https://pixabay.com/illustrations/astronaut-cosmos-universe-cosmonaut-9239765/"
     },
@@ -55,8 +55,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gd9b40a6cfb52d9f128a77199065fee71ae67efeb0938b8435fb2cc74c5c4e4683103b124892a2e08b2b492985eb326bd_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g2466ba9625d6c508bd5b16fed04101abe5ca9c74edcbdb37e7df2c1144d4516f8fa9304b4f09d8858e5b3b4f85612b4e_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g8903f9a62279ed12d3763affec7b71858a302b9d52a12ec5f8a81fdd19a55eade3b2b2c3763caccefb41de2e633caf38_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g790f5bcbf4d9ba99bec4db15510f5d726fc69aff5010882814a0656dcc6fa8edce5fe7a9799a01c647335f144d2d6eba_1280.jpg",
       "photographer": "WikiImages",
       "photographerURL": "https://pixabay.com/photos/eagle-nebula-ic-4703-fog-11150/"
     },
@@ -66,8 +66,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gf07acf66b4e8c31411b8ace10fe61c7a02c4c78275878876ddf4e5b3b211be9a3fa4ef2f608281cdea99ed040d38fff055f9209a0092359f10ab5f5ffeffe183_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g6b68ce7fd6e314ab871c1538faa995a96a35310a7c8e46a27b789ef2e9489f4fbdfa035cae64f2892a9b3177cb51ba19b9436e727b79010ba3331da8204fe594_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/ga8fbd42c5113abc2b985681e3b02afc9e6d990dc0a0fb256b390bc006b5dc29e4b565168a289cd7d46afb5e34a282871680f871d9662cdb41315123dc3524e25_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g3f0136433b4a73dad006ef38bc6b12ccbb301d24612565f4d5c8269f098fd406875806819209d81e91ad2a7ed425198de180922d1c5f951e0c98f5f0a4623177_1280.jpg",
       "photographer": "NickyPe",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-universe-astronomy-8963360/"
     },
@@ -77,8 +77,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/ga1a3226880e48109d692b3a6567e7eb9bf014b368dc44682f0e23eeaad9dec8d044d3d3bf4c4648648bcd152ff4eb4baaf355c8acae871e55988c0045e3d915a_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g61150070d00c4de703854ec0cb27de1e785b27babd18ec4eb7457959ded0f1d4ff77d839e5f61e41b9bf874bf8ccee52dff63a0e3c11695f71c47a6f06e3cd9f_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g8ea3cf1b314ca24d6e553e065f00bfd52bd51dc37c0b8a259f2f4b0542070d341ab7d8eb9012a3364ea10235a653cb94f14a3b690ac715baee11557ef288594b_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g1e0718fc35a91dd92f309ae96c7162ea5e157be5f8f735ed1b4100a1a815f05596d9e1bce228d3ed1895bdbd4d3ff94bbaa246d2ab5dee47ac63bb81f5472c95_1280.jpg",
       "photographer": "YolGezer",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-space-planets-nebula-8670286/"
     },
@@ -88,8 +88,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gc721ae9a124fea62a994a2720086b960e3e74f78167c02c09235761cb0ad44d84b9ec6c54f27b9a900c392e4a0ec221df89df880863d20711e0a7cfb93846f35_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g316ca339444b5a7a740fd27a07bb4cd46ca090de6ac5749114ccf8e7fee13b0185d569f465e374e13aba440aa03c2d8da7e7a70d6c42810c10c14981afecde87_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g3f480105cd908e5d9c257ecb269d5982a7685963a4e1412d1a037a4f3395b2d28fb0ffcb8d58eedbe8181bc72dc311e6fe71d09cc07e091c2f3221f5370e80f3_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g1d21a0dc67c90235bad4ad0df7026556d8af2dfe1ddeebf4c18bf3211fa1b3d93cdb75698ee08078fd8e184f8f88b110b7172afc641bca1155e193ee16f44757_1280.jpg",
       "photographer": "8385",
       "photographerURL": "https://pixabay.com/illustrations/lunar-landscape-space-gas-mist-2287215/"
     },
@@ -99,8 +99,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gfaa2d42bb20caf8181dcabf30c592269dc8c8401000488123be821e2cf5851acb18d400b4e7f868285198e189622dd95391749118ff510beeed142032e9f7be5_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g4edef02e4d24a1519c252ca1bc796a8c3bc79ef075d19419c04b716dda587e59f86f008671c5c2308fb771872e4b1335108f39fe0d53d21bcc19eda7923f9a24_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g350884926f2fc9a4b0f66a7d446e5dc9d1bc13980d7676d49719ea0cdc2497b2943c1d7330882b7502750d9db4ea1afd9f0c5dd0565bb1ce3ef5432a9ee9d5da_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g837cd763b16d99a861270824ba80fa1583c33f05c427f8d8d44e606cab508a382d2031f0eb7e90d06eea7ef487a9dd968c5ba3d6b7417767466eb9f6fefcb562_1280.jpg",
       "photographer": "YolGezer",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-space-galaxy-astronomy-9248639/"
     },
@@ -110,8 +110,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g7c4191676dc4508a2c5192c55d167668df2c1e53e8de46544a5ce5cf9e9081011ae21a266e746429121b1dbba797e3c616dfe69dba81a0e7cc2e321a8391664a_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g3a5eabf0a7ba0463699658c9413212850ed5f9181881c3489f9d4f44443b801542413b7ce904fe08ab3b6cd5e439459ddf2e099973324933241de6dd300220f2_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/gdb75ceca2437cdc82bc7db886443b9d740b7695d7ab9fbe3b2087d418bb8d94728efc60fac3ff3c19374f2d3df2e989a3606f02210e2e5ba2d3f9ca4b3705596_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g872250074af90df9927d77f98a56879972d09dd3f91e1a9ada7cfeecf9eb794431194eccef4625d32f2dbe0c7bf7d7c514ca62b73c4ac6d45eab4998537f3d08_1280.jpg",
       "photographer": "Vilkasss",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-galaxy-cosmos-space-9675322/"
     },
@@ -121,8 +121,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g34a40a1f5643784429eaa9b03e1f443338c4009dbb9a907ace9108dfd7d7361269d520f5cf9c964302c1b1af6680ddb5113cfb4092f3adabb575a19e0a5dfe76_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g05ebef1d670065b9fb86b728655618f1d013198f06e6c3adfa0d60097fd838e0d4719c1a6509c8dc15787baf64306aa014a1b8c7f7a55e5bdb5c0f2745ecdebf_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g4a40b248c2a7c6793bbacd2daaf4d0583429f5e4568aefdce45ebf8de77f58102355a6bccbbf2c64723d01aa572799c317c1247096946440e60457c986e94183_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g5dd96c372c5f7968e565770ca26170e88d7cbb5f4286f55c7a4061748e2e77d40bfe38c069442eb234eeaaaf622ba26348f62398a26c39484fb949eff8da91eb_1280.jpg",
       "photographer": "AberrantRealities",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-mystic-celestial-8676360/"
     },
@@ -132,8 +132,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g5a004e58590f02d5aa7cba9ed0fb19bd1de6a9447c2d68cf0223a0135f06ec0f29122468da221ecb5089acd99bba20e857eff9611918b5230cec7aad63262af8_640.jpg",
-      "fullUrl": "https://pixabay.com/get/geb8221b15e6984a7af5dae8c71af483474e2e04cee6a65ee829c0631b5a4ee89c48826a999122b7720a77eb58d8969eb8446e3e10e053a86b4bc6f7d24af6b73_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g8523a76c729edb0313111065b0088ab720beea0aa5992e07068f2009bf32cae3a799a1c70d533bfb0ef5442c6bc33d625607d503672bd3f938fccb5348437f98_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g3264ca4b77f5853e81da43262069bd2c073f083ba6f2485df924443889482e16cfd24fd8ef2362f4691de2e44bc1c6b7823a14a3c5bc2af8bc68bf355bb0507d_1280.jpg",
       "photographer": "InfiniteFantasy",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-space-spiral-light-8445503/"
     },
@@ -143,8 +143,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g46edfccbec9fbfdeb77a7bfa1ae5c8bd4c282f1a25af338a163b04535cce52d0b1f859e9edb1d0f9e5da5f9f4bdf1b666d43a0b671d1e44b94ea141342705289_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g420233419a2b13ef64bb89f9e7dba4199e20203a1c077d05cfbd5b8d53050d00c93213b1d6ace8c7077737dd96357f8b4dee8c41764088d742a790810427d174_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g8787bdcae6d39e341cd9f1d193b705114633e4e67e57780a7114d2862f061b2f1b9dd2075a18b0035bb97dafe8dad519a9933566eeb6bf9f69683d85bb48d54d_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g1503b89d88e2593c04839a091150f9d63b0f606e35ef2b48d4268279741faa204fd3ebd2d924edde9a2dfc66a1ae07624264bb2236984d3077ab9f7cfcae7ac4_1280.jpg",
       "photographer": "Vilkasss",
       "photographerURL": "https://pixabay.com/illustrations/space-surreal-abstract-dark-nebula-10042862/"
     },
@@ -154,10 +154,21 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g1775611cf9b63d752f97fca8924719618ba33e28bf9b799bc88aea06dba7cb87afaf9e2bdf1706d280fb41ec0216d94e4e302a593b0686b4b103d8071dbf9e11_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g3d3b7f3467463b2d2bd2da6928b6ef0e1377f6b8fd04fc05deb84f44a0f01895c2372ae5f41fc85d00dbe004d78dd75d6e72c0e1c92eb5d8fee7ea7fa51c6288_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/gb9357caa0160b337200797cd6c0d93bf09e051ae0c57209847f95954d2bd3652c0bb7a12de32b926314662f09e5ceb906452188615147e3fe1db17860f7b1ee5_640.jpg",
+      "fullUrl": "https://pixabay.com/get/gf52b1a49004cfa9dc9531e858d5a40b6750144f9dcee41a47f9160faed3c31a8ccc8ef1986a68151a45b75751b37b5668caec0af24f5b79057c558544ae50c96_1280.jpg",
       "photographer": "WorldCulturel",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-astronaut-space-8158781/"
+    },
+    {
+      "id": "px_8630459",
+      "title": "ai generated",
+      "isDepthReady": true,
+      "isPro": false,
+      "dominantHex": "#10131A",
+      "thumbUrl": "https://pixabay.com/get/gb918c1d882b6faa28415b224cbf248cdab847aa2dba66af62129e19d503b1b748dcd3329a3203a08eec07209328755711a4a58894b9f29a02a6e42fb4faa336b_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g5a054e4e8725d50b845293a1411db064d4a2534a88b338fe0f2cff911b9c699340b5ffdd3af3df424460eb4cdf146e35d618751fb7c01eb1af4f77940a52a92f_1280.jpg",
+      "photographer": "JuliusH",
+      "photographerURL": "https://pixabay.com/illustrations/ai-generated-robot-technology-8630459/"
     },
     {
       "id": "px_8527098",
@@ -165,8 +176,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g98190dd67c2e384081b2478586a9afa498f68cd3a507c7d8a4decb6cb90057c1ce3fdc29902373b997f7eb6e7c8118cb96f17dca78cc7ae3d1841f31b555068a_640.jpg",
-      "fullUrl": "https://pixabay.com/get/gb17fbb1584501112eb5c74a244319a6f258dff580102805a358ea2617b5ed68cae14065dd74d60a1c0e22fb847792f7e9d094e4c0ac9dac3b8ac41344c959e6e_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g020b070106c6bf906392b7c62ed38deaa8aebf679ba445684896a739426140765bd1f08b996f79e9f97ffb22b597072496d5a4f269fb54cc8ebba3fc91cf0a93_640.jpg",
+      "fullUrl": "https://pixabay.com/get/ga7c97dd9f40a12e702cc4e60eac8c1df9c9b5e87db729d3d8d0a6991e77b0c02e96f55029655f5c5d9731472406bc2c5a8e7a449e4d427549e9cde225acb1b7b_1280.jpg",
       "photographer": "InfiniteFantasy",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-space-nebula-galaxy-8527098/"
     },
@@ -176,54 +187,10 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g2517cb877f00088e01e24076d0f6ed7ea3d9ab2e356103147b53e65ea2d7193a51d5b06d783f588a0425e6fc839f3fdb0700c28ef8a6e6c86edec3236060d758_640.png",
-      "fullUrl": "https://pixabay.com/get/g19ee4ccecba1caf690317312e24b8f959de8a609992da003851a81c86b7019f586a8637e0ce86fba889dd41d8f2c1cdea946aaf5f1c1218c952d18630881dc54_1280.png",
+      "thumbUrl": "https://pixabay.com/get/g7e772f1649c2efe14ada81df987e1ff09f7b7c1da06b9fa75d68f908d4c44465310c5d9d903d99c3a4e02a47e5a2cfecfc16604daa91a40e184afac4d3d6cbe1_640.png",
+      "fullUrl": "https://pixabay.com/get/g796b56e2b8a0068b0afe3770db91dcd04a262b4d54dbb173e956372f4415703997dc92b41cf8afafd4f68a516d0a2bd240c838b71a43f174f1fab2d4457a1c78_1280.png",
       "photographer": "SmyrnaPro",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-cup-tea-space-8655646/"
-    },
-    {
-      "id": "px_8630459",
-      "title": "ai generated",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gfcf5196b478583402e33f831ae4a36164f4ed214ecc17b50b42a707baddb835eb4b8bf8eb8eb5b703f46da1ec03818ade790847a88d65bec4e142ef944a535b4_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g832c405eb5ccab5e9f04f6e5977146bb03bb4881bf25281c26b7b2e7b711e33abe1b87ecbe534d843497cd533bbe8575368c2b4a973dd30078bc9c8625d1066d_1280.jpg",
-      "photographer": "JuliusH",
-      "photographerURL": "https://pixabay.com/illustrations/ai-generated-robot-technology-8630459/"
-    },
-    {
-      "id": "px_9675324",
-      "title": "ai generated",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g938c101b918b2f0dc9619efccb1137f36d789117359d9c0d0ba92b166a45b151b0a1297767a3f30fd1ec2467e0337a084a1d08713cc1602562ce756b3f1370a9_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g67a6da796d960fb06e94fef42d57708b408fc2971f7df8290ef2fcdf0b4944434dd65ee7ce01b4a77ee5b881a95d66ab6ca932da3b0796aa1fd938b73cb98ef5_1280.jpg",
-      "photographer": "Vilkasss",
-      "photographerURL": "https://pixabay.com/illustrations/ai-generated-space-fractal-nebula-9675324/"
-    },
-    {
-      "id": "px_8459874",
-      "title": "ai generated",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g3825d853c1fca2f88e89b3f4423a865bf7eccba11ef8e2fcd81c266cc463fc331079de96dd5b8a562d66bd4bad96190d2fa6db7223697efa5713bad174dc2a24_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g61fad00c1942dd690141d29c381fcb9607e65dca86f19e812cd99beb056ea80aca54f7583a12b57bae957c4767b8894a9a7b701c0f015d432488db257b34cfe1_1280.jpg",
-      "photographer": "InfiniteFantasy",
-      "photographerURL": "https://pixabay.com/illustrations/ai-generated-nebula-galaxy-star-8459874/"
-    },
-    {
-      "id": "px_8158784",
-      "title": "ai generated",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gb238f51413a6faa81c5ae06777b0541baf8c53233e77fd6e1370b67f8b010f95613ee25324dd29f3a41aadb2f6d053db07a3f4b2688c68f38afea692035573ff_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g148c72e1b50d72f04d49ad2fd23691a9ee71f169bb490d4a66137c74d01a9262854602600118dd83288c2eb1e3a9bf747c6e78c194fa63df8a1abe5d44b444a1_1280.jpg",
-      "photographer": "WorldCulturel",
-      "photographerURL": "https://pixabay.com/illustrations/ai-generated-astronaut-space-8158784/"
     },
     {
       "id": "px_8973480",
@@ -231,10 +198,43 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gc9f781eb8f9fd631c140fa09b520a32e7c5bc55aa9ba72e04187865a5ee49595c1f86be3ccbe8913eee3ae23c97bd43bf812205df7763dadfbb680a551281dce_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g82f782da035cdf185b031bf46d1d3eb66f12858ede29a3b17f0fba722f4e2d888ad47783b52a1dac7eec2f2dd232b419fe6da1e77b1f2d291a7f32d2d6fd2d30_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g95d60c16015cc48a5ad0473f0806c4c34a152d1448aedf2f6b0a9e4369750113d2fb4a3fe0b75e3adb498c8ec06d0036205d9aa0fe8a50b12bed6c6b11793df0_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g3551ee94882a615a097029e4d98b3542d3d92ce0d07c4aad5c55e38232b2db2af8302d749b947553362c0dff4782b36bd35f8950b0670bf86d3095fc26c4a355_1280.jpg",
       "photographer": "YolGezer",
       "photographerURL": "https://pixabay.com/illustrations/ai-generated-astronaut-space-planet-8973480/"
+    },
+    {
+      "id": "px_6051239",
+      "title": "astronaut",
+      "isDepthReady": true,
+      "isPro": false,
+      "dominantHex": "#10131A",
+      "thumbUrl": "https://pixabay.com/get/g1556383795e3a052bb6f7e3757e29285a6ff6e18202e3478600544bdadea134ccf7e883c25cd327e178f0d6a6dee89251fa830ac1e3784a70a15bab305681721_640.jpg",
+      "fullUrl": "https://pixabay.com/get/gea37b1b7c077385450c1400d0c0efa0ce98f75bb02e14021ef87509e0d32daa4ee6eea56108c124a5320ab46cd0dd4c54802be89376d86ae64d45a90f9833d1e_1280.jpg",
+      "photographer": "elvina1332",
+      "photographerURL": "https://pixabay.com/illustrations/astronaut-moon-cosmos-cosmonaut-6051239/"
+    },
+    {
+      "id": "px_9675324",
+      "title": "ai generated",
+      "isDepthReady": true,
+      "isPro": false,
+      "dominantHex": "#10131A",
+      "thumbUrl": "https://pixabay.com/get/g07c9ac2feb2fb82bdc989a9ad95725015ce97060f68679b94f906123d8d54ba8344af647efb08dc2c1b39a44c1ff5df65ffbe3d412947788de97d265a7fc6388_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g12ca9be053e39603d99aba7b1c661b6828dbb4ff4b8180a31b7267b90300eff84ae8d5f93882085300f6744387e39ddd2204eaeec8930cbed8ba460b94de0e38_1280.jpg",
+      "photographer": "Vilkasss",
+      "photographerURL": "https://pixabay.com/illustrations/ai-generated-space-fractal-nebula-9675324/"
+    },
+    {
+      "id": "px_8158784",
+      "title": "ai generated",
+      "isDepthReady": true,
+      "isPro": false,
+      "dominantHex": "#10131A",
+      "thumbUrl": "https://pixabay.com/get/gb07c3de5487cde3b53b15d06d4990c26931a70045ae6f18fa538c8c8a235adbd4de98db215cf1f598555995ab263d69387151fd74203c8502e985cfb45fb9b25_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g4ebfa2f016fa86598dfad1700f9d7739fbc8a040e05e94b42f5ff84165c96717bb543c9b764998f99b03611866f7553f5728e6bfbeb970f3d43abf7d14ed81a8_1280.jpg",
+      "photographer": "WorldCulturel",
+      "photographerURL": "https://pixabay.com/illustrations/ai-generated-astronaut-space-8158784/"
     }
   ]
 }
