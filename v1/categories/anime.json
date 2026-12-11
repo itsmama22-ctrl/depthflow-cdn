@@ -1,20 +1,8 @@
 {
   "category": "anime",
-  "updatedAt": "2026-12-10T02:00:21.456Z",
-  "total": 26,
+  "updatedAt": "2026-12-11T05:02:38.318Z",
+  "total": 23,
   "items": [
-    {
-      "id": "pxv_171185",
-      "title": "ai generated Live",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#0B0D12",
-      "thumbUrl": "https://cdn.pixabay.com/video/2023/07/12/171185-844787983_medium.jpg",
-      "fullUrl": "https://cdn.pixabay.com/video/2023/07/12/171185-844787983_medium.jpg",
-      "liveVideoUrl": "https://cdn.pixabay.com/video/2023/07/12/171185-844787983_large.mp4",
-      "photographer": "MozoMozo",
-      "photographerURL": "https://pixabay.com/videos/id-171185/"
-    },
     {
       "id": "un_DpuDeYxla-Q",
       "title": "The vessel building's intricate honeycomb design",
@@ -33,22 +21,10 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/ge422ee1308e1d2fc12e27c1f3e2bcfa7c29aea4d61ffd657bc5a9aee460941f51108945492dffdbdf3308c390dc040bfbed4e1753c710a6fd7e037ffca0a9e84_640.png",
-      "fullUrl": "https://pixabay.com/get/g109277293d617c2ee4ca0fb167ca3fba68b848310520ea06323d19ce4354ab60e67723b8afd7c9b087aed3deecaeb054a29f7d679a9a450e138cd25ae6a7aa1d_1280.png",
+      "thumbUrl": "https://pixabay.com/get/g1e2e68dca5932b9a255e233d9944a3e211a5c1458e83894713b903d54b892c2296a7ea839fdbddd838507670224b4f80c0b014c05f73f88a50820854caf00280_640.png",
+      "fullUrl": "https://pixabay.com/get/ge973fb810e6b8f4eb14b548a48cf5d07ed842c9bb89f1e9ecce161d4c5c948755caf53a8b9af9fa8d7b2c28e881903d7b461f6baa9e577f878c215927515b87e_1280.png",
       "photographer": "Hardae",
       "photographerURL": "https://pixabay.com/illustrations/nature-art-wallpaper-minimalist-art-8036126/"
-    },
-    {
-      "id": "pxv_171184",
-      "title": "ai generated Live",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#0B0D12",
-      "thumbUrl": "https://cdn.pixabay.com/video/2023/07/12/171184-844787980_medium.jpg",
-      "fullUrl": "https://cdn.pixabay.com/video/2023/07/12/171184-844787980_medium.jpg",
-      "liveVideoUrl": "https://cdn.pixabay.com/video/2023/07/12/171184-844787980_large.mp4",
-      "photographer": "MozoMozo",
-      "photographerURL": "https://pixabay.com/videos/id-171184/"
     },
     {
       "id": "un_hfGlI1VAQl4",
@@ -68,8 +44,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g5071900090bdd6cbc8258ca468e845eff950c85ada627766755242f081c9cca8c0c72ffdde4542c9d664e9d7d6e84bc4f7daa67f44519907a1dab0262578ceb6_640.png",
-      "fullUrl": "https://pixabay.com/get/g2618270fed4aabbf27fd23aab91e4f305543b87ad4b43871f9fa53dc7c5698762e30d542e1789a69be198a804d4f629f4ea7a4595226fa5b591c7fbabbb4b2fc_1280.png",
+      "thumbUrl": "https://pixabay.com/get/ga06c401e94dc5242200ec2575c852e62abb92e5d1af04e60c8285bde6fa1d087af551449d51f6726001f6a39c05a883f922aa8f58dedb052e5eaa6ee78d2605f_640.png",
+      "fullUrl": "https://pixabay.com/get/gb46423e05d3013c924c0a8e0b997006d4f05d94b3369966b190d26d1d95200ff646640f332d47230cdfbf62c987ceafb431de33f59033fcac5850d5572a3ad64_1280.png",
       "photographer": "yayangart",
       "photographerURL": "https://pixabay.com/vectors/mountain-sea-shape-summer-sun-9472320/"
     },
@@ -91,8 +67,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gb2dedb00a9bf5e052e27ec1c6e90d933072e8fd8ff6a1a33d2c14529dd5d2422ab82615be319c0313b3516d167e5b30857b694b3a53c7de38daffde93672b756_640.png",
-      "fullUrl": "https://pixabay.com/get/ge0265a2f55cab4ddb25390f59e15c70e331b057755ce8e5c114a4e5c7e6e6b09b12988753ec7155b7095ed0b94805c9ff11b3618267bec8ea1bdf056fc1f3d08_1280.png",
+      "thumbUrl": "https://pixabay.com/get/gaf40558d9344eed4b25b34e4b2a7f68794b61115c7482271f0a7ee1d5f633209e1e0618a065a4702c867bbb488c134aeea134896ff73769e33cf1564852708c4_640.png",
+      "fullUrl": "https://pixabay.com/get/gdddba3b1ad97d789702beb883ffdc1cf9bfe27f4a6d0365f80cad07037979a12335a160957433377a251e3f6e7c2958261dbe304269d1a0b6387d6fae5806991_1280.png",
       "photographer": "Arl_Dlt",
       "photographerURL": "https://pixabay.com/illustrations/summer-landscape-banana-nature-7200676/"
     },
@@ -114,8 +90,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g682024de0a09278a0cc626c00efdd719496e077d87638558f0c9a8dabb832dcffdccc0b76717c0613a3b5aa06a80a6533dbcc9a5d3a6375a16d5837085d39899_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g2e272fd65e09c9e0ec4e52a5ff62db0231c843f3388fc56f7a6ccd47179ec9d9fd3730a2c6b139619ab37686803501fee5c132a7f4ba94733d2ba770b302e5e3_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g7283755f0e0e0fc1ccf7fec30737cb52e03ec8e6b383c1bb3b0ff2649ad0c26121e41e52ba0271a13476f1c8ca393fb1692c301b3a5bdcb7eee22a11c8d10e94_640.jpg",
+      "fullUrl": "https://pixabay.com/get/gad8725f6dedb02f72845d8c1024e64a5764e414b9621a9398be385f812660df40817d15590305380d089c2d71de851c06271e4ba2d7434cd78b97f4a6c288fd4_1280.jpg",
       "photographer": "the_iop",
       "photographerURL": "https://pixabay.com/illustrations/moon-nature-night-night-sky-heaven-10051671/"
     },
@@ -137,8 +113,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g49e0875b1f68320e2d1adf649cc075515f4799a1d0b895982c841a54041ed3b32ed1d488091bfd172f1d687838216126c9397f35c5ed0715a4653c77d7f2fbed_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g6ed3bc488ac51c1632e4e76c65f57e23df7905d0dabe1d3f6ceca35a52f9ac269f3537bd6a6c29c142b52afbc6d22d8e4dfcbb47dc7c996f598987d547ea2abc_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g498b6042371f2dac5f5e4bc1faed854f8dff0e703c217f5c942d145315c9b79881b4b7c738e2bfdce26236c19061bf2592b52693ebd271be1acf59b82c66688a_640.jpg",
+      "fullUrl": "https://pixabay.com/get/gc0d1646b5cae9ee792e885e730c7a51ff45f00b508fad83621321687db065a70b3b496568e2ea35c47cf57f08a1a0b57e77cef1974df36f0796a6cdf6bb4bf1d_1280.jpg",
       "photographer": "TyliJura",
       "photographerURL": "https://pixabay.com/illustrations/child-star-night-dream-reach-hope-10112985/"
     },
@@ -153,17 +129,6 @@
       "photographer": "Ayrton [avid.seq]",
       "photographerURL": "https://unsplash.com/@ayrton_?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "vkRinZAhq7w"
-    },
-    {
-      "id": "px_9236268",
-      "title": "village",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g6b9a8a17b1819d4adfdc251ef04b673bb707d00c79cc78e598fa0cb32eb6df391d0e21e7c629836ef7736581e945519e959d3f083a9faff2420da0383b6daa1b_640.jpg",
-      "fullUrl": "https://pixabay.com/get/gbfd1f5b53d03a41dc8fb15a3cfdba133191a26cbdd18dd150eb826fc0888fe769b1c014d53f7773e404e6c50925827c636c5d74219f87a0c0a54fb8a83034345_1280.jpg",
-      "photographer": "flutie8211",
-      "photographerURL": "https://pixabay.com/illustrations/village-christmas-town-countryside-9236268/"
     },
     {
       "id": "un_bJ1gs6uycx0",
