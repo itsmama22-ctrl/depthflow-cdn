@@ -1,6 +1,6 @@
 {
   "category": "anime",
-  "updatedAt": "2026-12-22T18:33:35.452Z",
+  "updatedAt": "2026-12-23T04:11:50.409Z",
   "total": 23,
   "items": [
     {
@@ -21,8 +21,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/ge1722d63d942b92570d5202d6a86d879a4e2f9e951b47fb63ba0e4658042b26205c72606e6a13a7c70a4588c3ef83b60214baddb41e4dba871c1d2cdb0c74155_640.png",
-      "fullUrl": "https://pixabay.com/get/g2a13a5c25fd125605f70be573111ead5665aecc289d48840cd23aae2b09a25def0f58c3b236929c8680605f7b7dc0c9fb0f9f5d43c1db1ca7affbb87106a96ad_1280.png",
+      "thumbUrl": "https://pixabay.com/get/g1cc26665afa1b57d5569cdf5901756d8911b9057c5b035214d3654f3a9e60f48ea47d76bae495b26300c2a3b0c8ede8c114971beebdc597a700100630906f8b1_640.png",
+      "fullUrl": "https://pixabay.com/get/gfcce4574cdc3191b9279b57ec6a9dca16d850bf6844d939978c4b4202b3487b2ff2bd8ff9e0cc3327820a3305bc356f75948a88eab72b293c0e79bbf223994c7_1280.png",
       "photographer": "Hardae",
       "photographerURL": "https://pixabay.com/illustrations/nature-art-wallpaper-minimalist-art-8036126/"
     },
@@ -44,8 +44,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g3bc4d76be7bac239042f99fa27e68ba7bef1594273918318c721d7ad5560cc75581c130083a0c7654911cb8bfd1ef9e0350a142662d061dd94654e006de84d3b_640.png",
-      "fullUrl": "https://pixabay.com/get/ge009bbf0fc89bc0ced2e08558a2f3338ea48591fc4102dd2b23b7d2fef60952ef63632bd613502a942678454e1b68bda5e4c4745132e0a7e28299cc74e7d6616_1280.png",
+      "thumbUrl": "https://pixabay.com/get/gbe93adc9c2cbf3e46b9439a86d0d71a1c9d488b1697851e5900ac0645cbfd91fb9801c656e5d456d06ac9ebe5c035d0f02ed6e43de8fe4f066e76af67e114d18_640.png",
+      "fullUrl": "https://pixabay.com/get/gad8b55d288036e791784bee760a15a277e9a943d145a08fdbf95de29f76837ce9156d8f71ea5a0a7624212e54f2c119fa04c67eeed4399c9c8a1a60193b7ac29_1280.png",
       "photographer": "Arl_Dlt",
       "photographerURL": "https://pixabay.com/illustrations/summer-landscape-banana-nature-7200676/"
     },
@@ -67,8 +67,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g4dd71afde7835e5a079fb538ed4ba2f22922fbf03a8571b96601ce9cb90736917846ff2e6b1d4147db727c9c343091d33925635505c01c4847ed60ab42240291_640.jpg",
-      "fullUrl": "https://pixabay.com/get/gb933361306ca6020e97750e33f015b0db0d3b9b1cbcced1c02669054dd1595105b57303006a10abfd861c97733908cbdddedef6343c3c5fe2498e75107181157_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g1d475da57cbce1c0dad8b591b425d9164e526411f4f5227deda0a28819f29a347eea353231c78d1327d19c81c399bf3bc4792bc378a2ac76b43162843f25a802_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g56b1d09a8abe3a70cf7f36babb79da87e0584de117c18997f12d3934bec17bdb7f29130aeb63b7ebe078faf41c90ad282d24609ea3fa48da530776dce62df966_1280.jpg",
       "photographer": "the_iop",
       "photographerURL": "https://pixabay.com/illustrations/moon-nature-night-night-sky-heaven-10051671/"
     },
@@ -90,8 +90,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g755d46408e53cd2589c4d70b438de8e2fb854a89f718389e38d91628afa7546b3208bbebd9488d90b672ebda87277273fe44b5674339039ba37ef68913d0ddc4_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g63ae89418f62df4d158925906cd867f8dd0e4a856430e38f9f1dd1c8e73efe5da86d19ba3a6f32c41c90efdfffeba013bec5193ca305c53447e652a782b193b1_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/g7e79e6b3f2d15857246f143edd62ebf2558b74953f9be2ce1b56229635dbd8b90f5de418dd10cce7771ab0f6fee1062d7e74c28ebb37857cfc4556ba3f37f855_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g634fd1a4453d4b211813a30e2400c8b8f6845460114bc26637e06df974ed76faa3fc6cb0a0c0a934c81a2ef59b0cca3956fde8e60a13aa9390e121041cc8f678_1280.jpg",
       "photographer": "TyliJura",
       "photographerURL": "https://pixabay.com/illustrations/child-star-night-dream-reach-hope-10112985/"
     },
@@ -113,8 +113,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gaf9d403168e62f12ec6fec4cfaedc568a8422f79050d7b38d6676ad78cd84502dadd5b504de99bf88a503b2a72a192aa6744cb4d8692c254efdb85a2f96c330b_640.jpg",
-      "fullUrl": "https://pixabay.com/get/ga88961ba9e79728550b57c6d3e615e9d7164c2b231c5ebae47c6961eca87b6eb025acfe78ec4c304653d51f98ba232b76d6e0aaa99663b84bc302a92275960dd_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/gf7c1c91a3d0b1a061d4f47851f85333b47b951fcbbbc9c3a37a2f96fd4da18163a9b828a8ad83323958dab6ee1dae28bfd7b163bb4011b2b62da74f3439bc5e1_640.jpg",
+      "fullUrl": "https://pixabay.com/get/gb76f65e2aea44aa65a29e94d3d76cdb6f9267d3091269043c40b2ce26f4e422ba9daf4030bf0b0a1f242d96cb065e6794d782063dfa575b0fcf21691ba8204ed_1280.jpg",
       "photographer": "flutie8211",
       "photographerURL": "https://pixabay.com/illustrations/village-christmas-town-countryside-9236268/"
     },
