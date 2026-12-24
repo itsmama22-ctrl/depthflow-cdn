@@ -1,6 +1,6 @@
 {
   "category": "spatial",
-  "updatedAt": "2026-12-24T04:19:01.710Z",
+  "updatedAt": "2026-12-24T18:07:11.320Z",
   "total": 15,
   "items": [
     {
@@ -9,8 +9,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#8c8c73",
-      "thumbUrl": "https://images.unsplash.com/photo-1676536162793-faa565d976d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1676536162793-faa565d976d4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1676536162793-faa565d976d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1676536162793-faa565d976d4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "Alona Gross",
       "photographerURL": "https://unsplash.com/@alonagrrr?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "qtoMPyiIBPA"
@@ -21,8 +21,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g463cc316d9f48ff4c9fe2c5511ee63ce2cbfee23cf721d489bda9a3061c89eaf1ffc2b7cc4579b26fdb978849ed85617edcce31e193132ddafcda68e7cd4602a_640.png",
-      "fullUrl": "https://pixabay.com/get/gd1b4edef11bf3932a00cec9242bace3a9398535800a900b75a91fd2ed77577f8396c31373647ae4fd8de5d4b04fb4941d8a0573cb7eb0a9eebd504980a5ab576_1280.png",
+      "thumbUrl": "https://pixabay.com/get/gcc5e15bf2c1a04610b94c54d3a389403adfa1a5e14cc4e51b801b67afc674f296b7b0061f54ce77e0868f4444eb7e65629a4fb92975f05a37df7b3a4ced97278_640.png",
+      "fullUrl": "https://pixabay.com/get/g36d711a90ba1d95b989a21bcc470a75de27c2cebad336bc679c46ff1bec1d11c8fa820fabe42ad0279cdb16f43a8bafe297e0614afb58e5c62d62c28c464d330_1280.png",
       "photographer": "yayangart",
       "photographerURL": "https://pixabay.com/vectors/dragonfly-abstract-art-design-10302152/"
     },
@@ -32,8 +32,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#405959",
-      "thumbUrl": "https://images.unsplash.com/photo-1650804366701-9f2174e9874d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1650804366701-9f2174e9874d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1650804366701-9f2174e9874d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1650804366701-9f2174e9874d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "Pawel Czerwinski",
       "photographerURL": "https://unsplash.com/@pawel_czerwinski?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "ICMosY8Uj6A"
@@ -44,8 +44,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gd7c327cc8e08fc8ba0c7013ad8bf4667110805c1287d5dad08314241ac93f7605a1467ebb4fb6531a7fde738480a2ff1e5c3bc0f8f640d1a07364e0559cd3495_640.jpg",
-      "fullUrl": "https://pixabay.com/get/ga6aa25268ac012aaf8b55507b603891f017407b84cd5ec787eae8958bd042e4bac6557269e25c5e7a7425ba2c2c514edc78342c7f090fcd041f4fc9b69b2690b_1280.jpg",
+      "thumbUrl": "https://pixabay.com/get/ga27ca3d5b4256e1cb43a1f12a35333eca65c8174b150310394cbd5400a8c64b4135c8a08b4fe6f753ff7a08a1a24abe12968ece0d125c7826dad0dc04649ada2_640.jpg",
+      "fullUrl": "https://pixabay.com/get/gf470f7900923e1a5fe5b78628cc27b9355e8907b0d5cf9f44b88c4807f65ccd8667871467db2a07597e877d030a06c9be196bc1ec95fe50330e044f38445f1fc_1280.jpg",
       "photographer": "marianacostastroberry",
       "photographerURL": "https://pixabay.com/illustrations/ball-gradient-background-art-7280265/"
     },
@@ -55,34 +55,11 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#262640",
-      "thumbUrl": "https://images.unsplash.com/photo-1641025389997-123b8fa9d2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1641025389997-123b8fa9d2ad?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1641025389997-123b8fa9d2ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1641025389997-123b8fa9d2ad?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "Chamfjord.",
       "photographerURL": "https://unsplash.com/@chamfjord?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "X0onwYtnfJY"
-    },
-    {
-      "id": "px_7326601",
-      "title": "sunrise",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gae2bdddf39cb5c46f97c2f7018c854bd9835cd6c55cc44822f00b508f74d49d65487cd9c7be14a13be8f55605af820831b733ca63291d7cc329f7f65904a90e7_640.jpg",
-      "fullUrl": "https://pixabay.com/get/g14db9945c595b622bd1d4b947b69d8a4076494249d927fc12b186c9997be10168b99b6fad14a6f4051f3426ac82f1e1cf4e46a598fcccb28de44f246176b2c0d_1280.jpg",
-      "photographer": "TianaZZ",
-      "photographerURL": "https://pixabay.com/illustrations/sunrise-sunset-desert-wall-art-7326601/"
-    },
-    {
-      "id": "un_ss6OtVnk0o4",
-      "title": "Abstract green shapes with metallic sheen on bla",
-      "isDepthReady": true,
-      "isPro": false,
-      "dominantHex": "#26260c",
-      "thumbUrl": "https://images.unsplash.com/photo-1755134148354-bddce4c93ad8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1755134148354-bddce4c93ad8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
-      "photographer": "Martin Martz",
-      "photographerURL": "https://unsplash.com/@martz90?utm_source=depthflow&utm_medium=referral",
-      "unsplashPhotoId": "ss6OtVnk0o4"
     },
     {
       "id": "px_8062284",
@@ -90,10 +67,33 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/g411b9f92683dc118a192507d6607e47448ce1d329734d49d697ffbd7e89abad6a46acff249ece67b778b37889570b1bb915cd8badfd942850695ef7ad97df528_640.png",
-      "fullUrl": "https://pixabay.com/get/gc3325dfe2e6db13c8a0a5bc7ed27308d06832a922d7739261efc2667afa120934fdee77fb0a4351b124cdd25fc7313efb27cb9cde3c2c84a2958f49a0bfb7f99_1280.png",
+      "thumbUrl": "https://pixabay.com/get/g8927bfe3b316b4d4f6178c66d80ce1ea62d3b4f8dde3cb9465124edb2938a94b571ad05abd014c182aed9c278deb25a4b00601ad15a81c16d817e3ae106883b2_640.png",
+      "fullUrl": "https://pixabay.com/get/g81ff2021937ae977a6af8be0f49f36328ddb8e199952b7d04983cfa698fc7668c2c7f886eda223f8d4dd00189e5f51dda21bdbe0afe6c9e2cfbf1087c371f5d8_1280.png",
       "photographer": "Hardae",
       "photographerURL": "https://pixabay.com/illustrations/mountain-ridges-giraffe-nature-8062284/"
+    },
+    {
+      "id": "un_ss6OtVnk0o4",
+      "title": "Abstract green shapes with metallic sheen on bla",
+      "isDepthReady": true,
+      "isPro": false,
+      "dominantHex": "#26260c",
+      "thumbUrl": "https://images.unsplash.com/photo-1755134148354-bddce4c93ad8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1755134148354-bddce4c93ad8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
+      "photographer": "Martin Martz",
+      "photographerURL": "https://unsplash.com/@martz90?utm_source=depthflow&utm_medium=referral",
+      "unsplashPhotoId": "ss6OtVnk0o4"
+    },
+    {
+      "id": "px_7326601",
+      "title": "sunrise",
+      "isDepthReady": true,
+      "isPro": false,
+      "dominantHex": "#10131A",
+      "thumbUrl": "https://pixabay.com/get/g55ee4f9575249b3fd756093c108f29673504ab9b301c381cd2d59e627b493604ea48d881b87d767483e9953af8c7ff26f30afb5215d160195f837bbfb6aa3224_640.jpg",
+      "fullUrl": "https://pixabay.com/get/g1c697c5f03f0a130a55ae1aac064ac7c8251c39dbeece65e7466a6210911cc2a9ff92282e325d83244ea994d588fd642fb2228d3564618c7d724b25203250ed8_1280.jpg",
+      "photographer": "TianaZZ",
+      "photographerURL": "https://pixabay.com/illustrations/sunrise-sunset-desert-wall-art-7326601/"
     },
     {
       "id": "un_Tt3Bm44arUA",
@@ -101,8 +101,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#260c0c",
-      "thumbUrl": "https://images.unsplash.com/photo-1679720765986-1b5b4effb9b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1679720765986-1b5b4effb9b8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1679720765986-1b5b4effb9b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1679720765986-1b5b4effb9b8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "Milad Fakurian",
       "photographerURL": "https://unsplash.com/@fakurian?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "Tt3Bm44arUA"
@@ -113,8 +113,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gc4abca735fad75995d2fd9429393a2da017990417c6fb5d00db870dfb20ad171492d7855680b84a5d497b6ba68c800d83fec6ea1e39734c45fdf94ea58b44423_640.png",
-      "fullUrl": "https://pixabay.com/get/g4e1c4be265d84d154eb5c8c249db7f5530894d48d52b9e61dd9cb959ed3ec1681bdb23b06521e07317f2277895fe5eecbfcdfb964a3a2578fddd8a03d2560178_1280.png",
+      "thumbUrl": "https://pixabay.com/get/g79caf77bd4c7b51cb451dc2752c5ab923d449652fcce38083a079edc9340b3581d99019e0f39c72c8191d7aefc6a01257628d7e688355dc115944de9fb854963_640.png",
+      "fullUrl": "https://pixabay.com/get/g4e7daef17b44ecd01c749b817cee5c25d913e86650f4b073b8d52b22fcfecd3640c0d2f26ff97865ea678e2194aaae6eb260e7807f965ffa0a3777cb54039a08_1280.png",
       "photographer": "Arl_Dlt",
       "photographerURL": "https://pixabay.com/illustrations/plane-holiday-travel-design-sky-7236193/"
     },
@@ -124,8 +124,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#8c8c8c",
-      "thumbUrl": "https://images.unsplash.com/photo-1672910059109-19d499a00465?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1672910059109-19d499a00465?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1672910059109-19d499a00465?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1672910059109-19d499a00465?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "Luke Jones",
       "photographerURL": "https://unsplash.com/@lukejonesdesign?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "T67xLXMPcgI"
@@ -136,8 +136,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#10131A",
-      "thumbUrl": "https://pixabay.com/get/gab8398427018267d8c1cea723a7590c023a059afd2b31472f3908eae1c27aee37430db9f4f520976d9c02b021273669151a810a76469f6a07273ea594408c6b4_640.png",
-      "fullUrl": "https://pixabay.com/get/g6ccc51667adb257a8332f69584b97dede8fc193ce56910e8b55eb57f592cf55b2854a9612f1f9df95c38aedf51a246aff8a0196b96e01908aa90772c3ac89277_1280.png",
+      "thumbUrl": "https://pixabay.com/get/g80387d49812a9650ef143607e2bca18400a402c2c2c8b0cee8f8b4aee18d77321a47c74b2071925a692b33366c7765966f50188d4babf93e5a661baf44663634_640.png",
+      "fullUrl": "https://pixabay.com/get/gc865cd8fc4691f6ad0029b78c940974f85e61c685e02591d1dbdac2a5da6fd948f8cf968bc07bdea4e5e863be50662a754689284de480ba8124280e953e00445_1280.png",
       "photographer": "GDJ",
       "photographerURL": "https://pixabay.com/vectors/christmas-tree-christmas-8434686/"
     },
@@ -147,8 +147,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#0c73c0",
-      "thumbUrl": "https://images.unsplash.com/photo-1734792314923-83195abb4911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1734792314923-83195abb4911?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1734792314923-83195abb4911?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1734792314923-83195abb4911?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "Dima Solomin",
       "photographerURL": "https://unsplash.com/@solomin?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "lWFSNBQiI8g"
@@ -159,8 +159,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#598ca6",
-      "thumbUrl": "https://images.unsplash.com/photo-1632516643720-e7f5d7d6ecc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1632516643720-e7f5d7d6ecc9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1632516643720-e7f5d7d6ecc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1632516643720-e7f5d7d6ecc9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "and machines",
       "photographerURL": "https://unsplash.com/@and_machines?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "vqTWfa4DjEk"
@@ -171,8 +171,8 @@
       "isDepthReady": true,
       "isPro": false,
       "dominantHex": "#260c0c",
-      "thumbUrl": "https://images.unsplash.com/photo-1755963216439-bd77f9690868?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=80&w=400",
-      "fullUrl": "https://images.unsplash.com/photo-1755963216439-bd77f9690868?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgwODU5NDJ8&ixlib=rb-4.1.0&q=85",
+      "thumbUrl": "https://images.unsplash.com/photo-1755963216439-bd77f9690868?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=80&w=400",
+      "fullUrl": "https://images.unsplash.com/photo-1755963216439-bd77f9690868?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQ2NTM3fDB8MXx0b3BpY3x8Q0R3dXdYSkFiRXd8fHx8fDJ8fDE3OTgxMzU2MzF8&ixlib=rb-4.1.0&q=85",
       "photographer": "Egor Litvinov",
       "photographerURL": "https://unsplash.com/@litvinov?utm_source=depthflow&utm_medium=referral",
       "unsplashPhotoId": "JS0JiY_T64M"
